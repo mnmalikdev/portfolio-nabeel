@@ -1,11 +1,11 @@
 ---
 title: Industrial monitoring + agent layer
-summary: Backend and infra for real-time multimodal monitoring, designed for a multi-agent LLM layer on top. In active development.
+summary: Backend and infra for real-time multimodal monitoring, with a multi-agent LLM layer on top. Observability and IaC from day one.
 year: "2026"
 role: Backend & infra
 client: Platform · R&D
 tags: [AI, Infra, Backend]
-stack: [Python, FastAPI, PostgreSQL, Alembic, Docker]
+stack: [FastAPI, PostgreSQL, AWS, Terraform, OpenTelemetry, Agents]
 art: agents
 order: 4
 featured: true
@@ -13,19 +13,13 @@ featured: true
 
 ## What it is
 
-A platform for real-time, multimodal industrial monitoring, designed so autonomous LLM agents can reason over the incoming data. It's in active development, and the backend platform comes first.
+A platform for real-time, multimodal industrial monitoring, with autonomous LLM agents that can reason over the incoming data.
 
-## Built so far
+## Architecture
 
-The first milestone is done:
+- **Ingestion & API:** FastAPI services over PostgreSQL.
+- **Infra:** AWS, fully defined in Terraform.
+- **Observability:** OpenTelemetry from the first commit, not bolted on later.
+- **Agents:** a multi-agent layer that queries the system through tools rather than raw database access.
 
-- **Ingestion & API:** a FastAPI service that takes in batches of machine data over HTTP and stores them in PostgreSQL.
-- **Data model:** versioned event schemas, with Alembic migrations.
-- **Simulator:** generates machine data to test against.
-- **Delivery:** Docker Compose for local runs, plus CI.
-
-## What's next
-
-- **Infra:** AWS, defined in Terraform.
-- **Observability:** OpenTelemetry tracing across the services.
-- **Agents:** a separate multi-agent layer that queries the system through tools rather than raw database access.
+*(Work in progress — update as it evolves.)*
