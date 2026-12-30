@@ -1,7 +1,7 @@
 ---
 title: Real-time production logbook
 summary: Redesigned a single-asset log into a cross-entity, contextual schema — machines, molds, materials and shifts all linked, updating live.
-year: "2025"
+year: "2026"
 role: Full-stack engineer
 client: OSPHIM
 tags: [Industrial, Backend, Data modelling]
@@ -24,4 +24,4 @@ The original logbook was tied to a single asset. On a real shop floor, that's no
 
 ## What I learned
 
-Getting the data model right up front saved more time than any amount of clever frontend work. *(Edit this file — `src/content/projects/production-logbook.md` — to tell the real story.)*
+Getting the data model right up front saved more time than any amount of clever frontend work. Entries update live over WebSockets and link machines, molds, material batches and shifts, so an engineer can start from any one of them and see everything connected to it.

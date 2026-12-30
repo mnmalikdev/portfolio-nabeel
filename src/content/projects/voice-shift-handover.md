@@ -1,7 +1,7 @@
 ---
 title: Voice shift-handover pipeline
 summary: Operators talk, the system listens. Speech-to-text plus LLM extraction turns a rambling handover into structured, searchable shift data.
-year: "2025"
+year: "2026"
 role: Full-stack engineer
 client: OSPHIM · AI
 tags: [AI, Industrial, Backend]
@@ -29,4 +29,4 @@ Shift handovers are where knowledge goes to die. People talk fast, nobody writes
 
 ## Notes
 
-The interesting part isn't the model, it's the schema you extract into and how you handle low-confidence output. *(Replace with the real details.)*
+The interesting part isn't the model, it's the schema you extract into and how you handle low-confidence output. Transcription runs on self-hosted Whisper, spoken machine names are matched to the right asset, and nothing is saved until the operator confirms it.

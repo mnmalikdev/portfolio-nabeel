@@ -1,7 +1,7 @@
 ---
 title: Multi-cavity experiment config
 summary: Tooling that lets process engineers set up and compare experiments across every cavity of a mold, without spreadsheet archaeology.
-year: "2025"
+year: "2026"
 role: Full-stack engineer
 client: OSPHIM
 tags: [Industrial, Frontend]
@@ -20,4 +20,6 @@ Molds can have many cavities, and each one can behave differently. Setting up ex
 
 A configuration UI that treats the mold as a grid of cavities, with experiment parameters that can be applied per cavity or in bulk, and results you can compare side by side.
 
-*(Edit `src/content/projects/multi-cavity-config.md` with the real story.)*
+## Outcome
+
+A 16-cavity mold now needs one setup, not 16.
