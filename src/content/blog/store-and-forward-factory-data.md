@@ -1,5 +1,5 @@
 ---
-title: Store and forward: keeping factory data exact through outages
+title: "Store and forward: keeping factory data exact through outages"
 date: 2026-12-31
 excerpt: Where machine data goes when the factory network dies, and the edge pattern that keeps the production record exact.
 tags: [Industrial AI, OPC UA, MQTT, Backend]
